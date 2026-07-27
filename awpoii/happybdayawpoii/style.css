@@ -1,0 +1,1590 @@
+/* ==========================================
+   HAPPY BIRTHDAY WEBSITE
+   STYLE.CSS PART 1
+========================================== */
+
+
+/* ================================
+   RESET
+================================ */
+
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:
+    "Poppins",
+    "Segoe UI",
+    sans-serif;
+
+}
+
+
+
+
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #fff0f7,
+        #f8e8ff,
+        #e8f7ff
+    );
+
+
+    color:#4a3158;
+
+}
+
+
+
+
+
+
+
+/* ================================
+   SECTIONS
+================================ */
+
+
+.section{
+
+    min-height:100vh;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+    position:relative;
+
+}
+
+
+
+.hidden{
+
+    display:none !important;
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   WELCOME SCREEN
+================================ */
+
+
+.welcome-container{
+
+    text-align:center;
+
+    animation:
+
+    fadeIn 1.5s ease;
+
+}
+
+
+
+
+
+.welcome-container h1{
+
+    font-size:60px;
+
+    color:#8b5cf6;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+.welcome-container p{
+
+    font-size:24px;
+
+    margin-bottom:35px;
+
+}
+
+
+
+
+
+
+
+/* ================================
+   GIFT
+================================ */
+
+
+.gift{
+
+    font-size:130px;
+
+    cursor:pointer;
+
+    display:inline-block;
+
+    animation:
+
+    giftFloat 2s infinite ease-in-out;
+
+    transition:.4s;
+
+}
+
+
+
+.gift:hover{
+
+    transform:
+
+    scale(1.2)
+    rotate(-10deg);
+
+}
+
+
+
+
+
+
+
+.click-text{
+
+    font-size:18px !important;
+
+    opacity:.7;
+
+}
+
+
+
+
+
+
+
+
+
+/* ================================
+   INSTAGRAM STORY SECTION
+================================ */
+
+
+#slideshow{
+
+    background:
+
+    radial-gradient(
+        circle,
+        #fff0fa,
+        #eadcff
+    );
+
+}
+
+
+
+
+
+
+
+.story-container{
+
+    width:390px;
+
+    height:700px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:35px;
+
+    background:black;
+
+    box-shadow:
+
+    0 30px 80px rgba(0,0,0,.25);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   STORY PROGRESS BARS
+================================ */
+
+
+.story-bars{
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+    right:20px;
+
+    height:5px;
+
+    display:flex;
+
+    gap:5px;
+
+    z-index:5;
+
+}
+
+
+
+
+
+.story-bar{
+
+    height:100%;
+
+    flex:1;
+
+    background:
+
+    rgba(255,255,255,.4);
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+.story-bar.active{
+
+    background:white;
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   STORY INTRO
+================================ */
+
+
+.story-intro{
+
+    position:absolute;
+
+    z-index:4;
+
+    text-align:center;
+
+    color:white;
+
+    padding:30px;
+
+    animation:
+
+    fadeIn 1s ease;
+
+}
+
+
+
+
+
+.story-intro h2{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.story-intro p{
+
+    font-size:18px;
+
+}
+
+
+
+
+
+
+
+
+
+/* ================================
+   PHOTO AREA
+================================ */
+
+
+.story-photo{
+
+    width:100%;
+
+    height:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+
+
+#photo{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    animation:
+
+    storyZoom 5s ease infinite;
+
+}
+
+
+
+
+
+
+
+
+@keyframes storyZoom{
+
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+
+    to{
+
+        transform:scale(1.12);
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   TRANSITION
+================================ */
+
+
+.transition-box{
+
+    text-align:center;
+
+}
+
+
+
+
+.transition-box h1{
+
+    font-size:48px;
+
+    color:#8b5cf6;
+
+    margin-bottom:40px;
+
+}
+
+
+
+
+
+
+
+/* ================================
+   BUTTON
+================================ */
+
+
+button{
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:30px;
+
+    background:#9b6cff;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+
+    0 10px 25px rgba(139,92,246,.3);
+
+}
+
+
+
+
+
+button:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+
+
+button:active{
+
+    transform:scale(.95);
+
+}
+
+/* ==========================================
+   HAPPY BIRTHDAY WEBSITE
+   STYLE.CSS PART 2
+========================================== */
+
+
+
+
+
+/* ================================
+   SCRAPBOOK SECTION
+================================ */
+
+
+.scrapbook-container{
+
+    width:90%;
+
+    text-align:center;
+
+}
+
+
+
+
+
+.scrapbook-container h1{
+
+    font-size:45px;
+
+    color:#8b5cf6;
+
+    margin-bottom:40px;
+
+}
+
+
+
+
+
+
+
+.scrapbook{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:35px;
+
+    margin-bottom:40px;
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   FUNNY MEMORY CARDS
+================================ */
+
+
+.funnyCard{
+
+    width:220px;
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:15px;
+
+
+    box-shadow:
+
+    0 20px 40px rgba(0,0,0,.18);
+
+
+    transform:
+
+    rotate(-5deg);
+
+
+    transition:.5s;
+
+    opacity:0;
+
+}
+
+
+
+
+
+.funnyCard:nth-child(even){
+
+    transform:
+
+    rotate(6deg);
+
+}
+
+
+
+
+
+.funnyCard:hover{
+
+    transform:
+
+    translateY(-15px)
+    scale(1.08)
+    rotate(0deg);
+
+}
+
+
+
+
+
+
+.funnyCard img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+}
+
+
+
+
+
+.funnyCard p{
+
+    margin-top:15px;
+
+    color:#68427d;
+
+    font-size:16px;
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   LETTER SECTION
+================================ */
+
+
+.paper{
+
+    width:min(700px,90%);
+
+
+    background:
+
+    #fffaf2;
+
+
+    padding:50px;
+
+
+    border-radius:25px;
+
+
+
+    box-shadow:
+
+    0 25px 60px rgba(0,0,0,.18);
+
+
+
+    text-align:center;
+
+
+    position:relative;
+
+}
+
+
+
+
+
+
+.paper::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:15px;
+
+    border:
+
+    2px dashed #e7c7ff;
+
+
+    border-radius:18px;
+
+    pointer-events:none;
+
+}
+
+
+
+
+
+
+
+.paper h1{
+
+    font-size:42px;
+
+    color:#8b5cf6;
+
+    margin-bottom:35px;
+
+}
+
+
+
+
+
+
+
+.letter-text p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+    color:#68427d;
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   MEMORY JAR
+================================ */
+
+
+.jar-container{
+
+    text-align:center;
+
+}
+
+
+
+
+
+.jar-container h1{
+
+    font-size:42px;
+
+    color:#8b5cf6;
+
+    margin-bottom:50px;
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   GLASS JAR
+================================ */
+
+
+.glass-jar{
+
+    width:320px;
+
+    height:390px;
+
+    margin:auto;
+
+    position:relative;
+
+    overflow:hidden;
+
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        rgba(255,255,255,.6),
+
+        rgba(220,220,255,.25)
+
+    );
+
+
+    border:
+
+    6px solid rgba(255,255,255,.8);
+
+
+    border-radius:
+
+    40px 40px 80px 80px;
+
+
+
+    box-shadow:
+
+    inset 0 0 40px rgba(255,255,255,.8),
+
+    0 30px 70px rgba(0,0,0,.2);
+
+
+
+    backdrop-filter:blur(8px);
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   JAR LID
+================================ */
+
+
+.jar-lid{
+
+    position:absolute;
+
+
+    top:-25px;
+
+    left:40px;
+
+    width:240px;
+
+    height:35px;
+
+
+    background:#d8c4ff;
+
+
+    border-radius:30px;
+
+
+    box-shadow:
+
+    0 10px 20px rgba(0,0,0,.15);
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   SCROLLS INSIDE JAR
+================================ */
+
+
+.scrolls{
+
+    height:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+    padding:40px 25px;
+
+}
+
+
+
+
+
+.scroll{
+
+    width:65px;
+
+    height:65px;
+
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #fff5d9,
+
+        #f3d89b
+
+    );
+
+
+    border-radius:50%;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    font-size:35px;
+
+
+    cursor:pointer;
+
+
+    box-shadow:
+
+    0 10px 20px rgba(0,0,0,.15);
+
+
+    transition:.4s;
+
+}
+
+
+
+
+
+.scroll:hover{
+
+    transform:
+
+    translateY(-15px)
+    rotate(10deg)
+    scale(1.15);
+
+}
+
+
+
+
+
+
+
+.jar-container > p{
+
+    margin:30px;
+
+    font-size:18px;
+
+    color:#68427d;
+
+}
+
+/* ==========================================
+   HAPPY BIRTHDAY WEBSITE
+   STYLE.CSS PART 3
+========================================== */
+
+
+
+
+
+/* ================================
+   MEMORY POPUP
+================================ */
+
+
+.memory-popup{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+
+    rgba(0,0,0,.45);
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:1000;
+
+}
+
+
+
+
+
+
+.memory-paper{
+
+    width:350px;
+
+    min-height:280px;
+
+
+    background:
+
+    #fff8e7;
+
+
+    padding:40px;
+
+
+    border-radius:20px;
+
+
+    text-align:center;
+
+
+    box-shadow:
+
+    0 25px 60px rgba(0,0,0,.3);
+
+
+    animation:
+
+    scrollOpen .6s ease;
+
+}
+
+
+
+
+
+
+.memory-paper h2{
+
+    color:#8b5cf6;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+.memory-paper p{
+
+    font-size:18px;
+
+    line-height:1.6;
+
+    color:#68427d;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+
+
+
+@keyframes scrollOpen{
+
+
+    from{
+
+        transform:
+
+        scale(.3)
+        rotate(-20deg);
+
+
+        opacity:0;
+
+    }
+
+
+
+    to{
+
+        transform:
+
+        scale(1)
+        rotate(0deg);
+
+
+        opacity:1;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ================================
+   FINAL SECTION
+================================ */
+
+
+.ending-container{
+
+    text-align:center;
+
+    animation:
+
+    fadeIn 1.5s ease;
+
+}
+
+
+
+
+.ending-container h1{
+
+    font-size:65px;
+
+    color:#8b5cf6;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+
+.final-heart{
+
+    font-size:120px;
+
+    animation:
+
+    heartBeat 1.5s infinite;
+
+    margin:30px;
+
+}
+
+
+
+
+
+.ending-container p{
+
+    font-size:24px;
+
+    max-width:650px;
+
+    line-height:1.7;
+
+    margin:20px auto;
+
+    color:#68427d;
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   FLOATING HEARTS BACKGROUND
+================================ */
+
+
+.floating-heart{
+
+    position:fixed;
+
+    pointer-events:none;
+
+    z-index:999;
+
+    animation:
+
+    floatUp 6s linear;
+
+}
+
+
+
+
+
+@keyframes floatUp{
+
+
+    from{
+
+        transform:
+
+        translateY(0)
+        rotate(0deg);
+
+
+        opacity:1;
+
+    }
+
+
+
+    to{
+
+
+        transform:
+
+        translateY(-120vh)
+        rotate(360deg);
+
+
+        opacity:0;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   GENERAL ANIMATIONS
+================================ */
+
+
+@keyframes fadeIn{
+
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+        translateY(30px);
+
+    }
+
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+        translateY(0);
+
+    }
+
+
+}
+
+
+
+
+
+
+@keyframes giftFloat{
+
+
+    0%{
+
+        transform:
+
+        translateY(0);
+
+    }
+
+
+
+    50%{
+
+        transform:
+
+        translateY(-20px);
+
+    }
+
+
+
+    100%{
+
+        transform:
+
+        translateY(0);
+
+    }
+
+
+}
+
+
+
+
+
+
+
+@keyframes heartBeat{
+
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+
+    25%{
+
+        transform:scale(1.2);
+
+    }
+
+
+
+    50%{
+
+        transform:scale(1);
+
+    }
+
+
+
+    75%{
+
+        transform:scale(1.2);
+
+    }
+
+
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+
+@media(max-width:768px){
+
+
+
+    .welcome-container h1{
+
+        font-size:40px;
+
+    }
+
+
+
+    .gift{
+
+        font-size:90px;
+
+    }
+
+
+
+    .story-container{
+
+        width:95vw;
+
+        height:85vh;
+
+        border-radius:25px;
+
+    }
+
+
+
+    .story-intro h2{
+
+        font-size:24px;
+
+    }
+
+
+
+    .transition-box h1{
+
+        font-size:32px;
+
+    }
+
+
+
+    .scrapbook-container h1{
+
+        font-size:35px;
+
+    }
+
+
+
+    .funnyCard{
+
+        width:170px;
+
+    }
+
+
+
+    .funnyCard img{
+
+        height:170px;
+
+    }
+
+
+
+    .paper{
+
+        padding:30px;
+
+    }
+
+
+
+    .paper h1{
+
+        font-size:32px;
+
+    }
+
+
+
+    .letter-text p{
+
+        font-size:17px;
+
+    }
+
+
+
+    .glass-jar{
+
+        width:270px;
+
+        height:330px;
+
+    }
+
+
+
+    .jar-lid{
+
+        width:200px;
+
+        left:35px;
+
+    }
+
+
+
+    .ending-container h1{
+
+        font-size:42px;
+
+    }
+
+
+
+    .final-heart{
+
+        font-size:90px;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:450px){
+
+
+
+    .section{
+
+        padding:20px;
+
+    }
+
+
+
+    button{
+
+        padding:12px 25px;
+
+        font-size:16px;
+
+    }
+
+
+
+    .scroll{
+
+        width:55px;
+
+        height:55px;
+
+        font-size:28px;
+
+    }
+
+
+}
